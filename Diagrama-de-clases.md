@@ -1,1 +1,1 @@
-imagen
+![](WikiImages/Diagrama de clases.png)
