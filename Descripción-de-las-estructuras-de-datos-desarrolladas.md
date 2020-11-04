@@ -1,1 +1,3 @@
-# Lista enlazada
+# Lista simplemente enlazada
+
+# Lista doblemente enlazada
