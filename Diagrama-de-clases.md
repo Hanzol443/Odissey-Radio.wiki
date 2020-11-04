@@ -1,1 +1,1 @@
-![](WikiImages/Diagrama de clases.png)
+![](https://github.com/Hanzol443/Odissey-Radio/blob/main/WikiImages/Diagrama%20de%20clases.png)
