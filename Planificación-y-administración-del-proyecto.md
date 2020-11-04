@@ -1,4 +1,4 @@
-Se utilizo Azure DevOps para la planificacion del proyecto, asi como la aplicacion Lucidchart para la creacion del diagrama de criticalidad, asi como el plan de iteraciones.
+Se utilizo [Azure DevOps](https://dev.azure.com/jeanfr14/SpoTECfy) para la planificacion del proyecto, asi como la aplicacion Lucidchart para la creacion del diagrama de criticalidad, asi como el plan de iteraciones.
 
 ## Historias de usuario
 ![](https://github.com/Hanzol443/Odissey-Radio/blob/main/WikiImages/Historias%20de%20usuario.PNG)
